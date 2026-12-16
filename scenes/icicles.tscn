@@ -7,7 +7,7 @@
 size = Vector2(64, 400)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b3tem"]
-size = Vector2(10, 200)
+size = Vector2(10, 220)
 
 [node name="Icicles" type="Node2D" unique_id=1052174581]
 script = ExtResource("1_b3tem")
@@ -38,6 +38,7 @@ shape = SubResource("RectangleShape2D_h5a1j")
 [node name="ScoreZone" type="Area2D" parent="." unique_id=2026330399]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreZone" unique_id=1788294199]
+position = Vector2(0, -310)
 shape = SubResource("RectangleShape2D_b3tem")
 
 [connection signal="body_entered" from="ScoreZone" to="." method="_on_score_zone_body_entered"]

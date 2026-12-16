@@ -4,8 +4,8 @@ const icicles_scene = preload("res://scenes/icicles.tscn")
 
 const SPACING = 450.0
 const SPAWN_AHEAD = 1500.0
-const GAP_Y_MIN = 100.0
-const GAP_Y_MAX = 520.0
+const GAP_Y_MIN = 500.0
+const GAP_Y_MAX = 720.0
 
 var next_icicle_x = 900.0
 var icicle_list = []
