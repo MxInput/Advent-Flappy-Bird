@@ -18,8 +18,12 @@ var can_restart = false #NEW
 @onready var borders = $Borders
 @onready var score_label = $UI/ScoreLabel #NEW
 @onready var message_label = $UI/MessageLabel #NEW
+@onready var hs_label = $UI/HSLabel #NEW
 
 func _ready() -> void: #NEW
+	if (Stats.high_score != null):
+		hs_label.text = str(Stats.high_score)
+		
 	player.died.connect(_on_player_died)
 	#whenever the player emits "died", run the function at the bottom of this script
 
@@ -54,6 +58,10 @@ func _on_scored() -> void: #NEW
 	score_label.text = str(score)
 
 func _on_player_died() -> void: #NEW
+	if (Stats.high_score == null || Stats.high_score < score):
+		Stats.high_score = score
+		hs_label.text = "NEW HIGH SCORE"
+		
 	game_over = true
 	message_label.text = "oh no, the bird's journey has ended early :<\npress space to try again"
 	message_label.show()
