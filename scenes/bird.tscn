@@ -1,20 +1,65 @@
 [gd_scene format=3 uid="uid://cgo1ywhuhcgdr"]
 
 [ext_resource type="Script" uid="uid://dg0oi4xewq2vq" path="res://scripts/player.gd" id="1_3po83"]
-[ext_resource type="Texture2D" uid="uid://c5uc8i36tqepv" path="res://icon.svg" id="1_kqhkv"]
+[ext_resource type="Texture2D" uid="uid://dvs34d3iks4x" path="res://images/bird.png" id="2_3po83"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hq4t0"]
+atlas = ExtResource("2_3po83")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_twsrt"]
+atlas = ExtResource("2_3po83")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7mtg"]
+atlas = ExtResource("2_3po83")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bdh3x"]
+atlas = ExtResource("2_3po83")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jggmu"]
+atlas = ExtResource("2_3po83")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hrcfq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hq4t0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_twsrt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7mtg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bdh3x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jggmu")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3po83"]
-size = Vector2(112, 119)
+size = Vector2(34, 37)
 
 [node name="Player" type="CharacterBody2D" unique_id=967170296]
 motion_mode = 1
 script = ExtResource("1_3po83")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1599932243]
-texture = ExtResource("1_kqhkv")
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=229519285]
+position = Vector2(-1, 1.0000019)
+sprite_frames = SubResource("SpriteFrames_hrcfq")
+autoplay = "default"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1565027437]
-position = Vector2(-1, 0.5)
+position = Vector2(-5, 4.5)
 shape = SubResource("RectangleShape2D_3po83")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=766147848]
