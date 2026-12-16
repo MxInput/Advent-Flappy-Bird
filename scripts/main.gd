@@ -54,6 +54,8 @@ func spawn_icicles(x: float) -> void:
 	icicle_list.append(icicles)
 
 func _on_scored() -> void: #NEW
+	score_label.add_theme_font_size_override("font_size", 80)
+	score_label.sized_up = true
 	score += 1
 	score_label.text = str(score)
 
