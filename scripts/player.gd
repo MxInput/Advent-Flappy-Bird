@@ -29,6 +29,7 @@ func _physics_process(delta: float) -> void:
 		#if we're dead, don't do anything at all
 
 	if Input.is_action_just_pressed("jump"):
+		$Particles.emitting = true
 		velocity.y = FLAP_STRENGTH
 		started = true
 		#we SET the y velocity here instead of adding to it, so all of the jumps seem the same

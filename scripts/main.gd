@@ -27,7 +27,7 @@ func _ready() -> void: #NEW
 	player.died.connect(_on_player_died)
 	#whenever the player emits "died", run the function at the bottom of this script
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	borders.position.x = player.position.x
 
 	#hide the "press space" message as soon as santa takes off (NEW)
