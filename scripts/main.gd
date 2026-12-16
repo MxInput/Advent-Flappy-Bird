@@ -4,8 +4,8 @@ const icicles_scene = preload("res://scenes/icicles.tscn")
 
 const SPACING = 450.0
 const SPAWN_AHEAD = 1500.0
-const GAP_Y_MIN = 205.0
-const GAP_Y_MAX = 435.0
+const GAP_Y_MIN = 100.0
+const GAP_Y_MAX = 520.0
 
 var next_icicle_x = 900.0
 var icicle_list = []
@@ -55,7 +55,7 @@ func _on_scored() -> void: #NEW
 
 func _on_player_died() -> void: #NEW
 	game_over = true
-	message_label.text = "oh no, the reindeer are not impressed :(\npress space to try again"
+	message_label.text = "oh no, the bird's journey has ended early :<\npress space to try again"
 	message_label.show()
 	await get_tree().create_timer(0.5).timeout
 	#"await" pauses this function for half a second so you can't instantly restart
