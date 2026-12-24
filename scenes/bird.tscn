@@ -48,7 +48,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_twsrt")
 }, {
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_b7mtg")
 }, {
 "duration": 1.0,
@@ -84,6 +84,7 @@ process_material = SubResource("ParticleProcessMaterial_bdh3x")
 position = Vector2(-1, 1.0000019)
 sprite_frames = SubResource("SpriteFrames_hrcfq")
 autoplay = "default"
+frame_progress = 0.24925257
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1565027437]
 position = Vector2(-5, 4.5)

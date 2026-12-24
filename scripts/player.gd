@@ -52,5 +52,7 @@ func _physics_process(delta: float) -> void:
 		#if that number isn't zero, he hit something
 
 func die() -> void:
+	$Sprite2D.stop()
+	$Sprite2D.modulate = Color.FIREBRICK
 	alive = false
 	died.emit()
